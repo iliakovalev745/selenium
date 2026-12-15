@@ -1,0 +1,32 @@
+[
+    {
+        "id": "10_percent_of_200",
+        "percent": 10,
+        "amount": 200,
+        "expected": 20
+    },
+    {
+        "id": "25_percent_of_80",
+        "percent": 25,
+        "amount": 80,
+        "expected": 20
+    },
+    {
+        "id": "0_percent_of_500",
+        "percent": 0,
+        "amount": 500,
+        "expected": 0
+    },
+    {
+        "id": "100_percent_of_37",
+        "percent": 100,
+        "amount": 37,
+        "expected": 37
+    },
+    {
+        "id": "33_percent_of_100",
+        "percent": 33,
+        "amount": 100,
+        "expected": 33
+    }
+]
